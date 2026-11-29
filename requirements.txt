@@ -1,0 +1,15 @@
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+opencv-python
+onnxruntime          # onnxruntime-gpu on a GPU machine
+rtmlib
+mediapipe
+matplotlib
+kagglehub
+huggingface_hub>=1.3,<2.0
+streamlit
+google-cloud-storage   # optional cache / checkpoint backup
+ipython

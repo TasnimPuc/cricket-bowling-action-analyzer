@@ -1,0 +1,8 @@
+numpy
+pandas
+opencv-python-headless
+onnxruntime
+rtmlib
+mediapipe
+matplotlib
+streamlit
