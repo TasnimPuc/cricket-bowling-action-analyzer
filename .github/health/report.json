@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/cricket-bowling-action-analyzer",
     "url": "https://github.com/TasnimPuc/cricket-bowling-action-analyzer",
-    "generated": "2026-11-30T04:44Z",
+    "generated": "2026-12-07T04:43Z",
     "window_days": 90,
     "description": "Finds deliveries in broadcast cricket video (TCN+BiGRU, Panoptic Quality) and screens elbow extension with RTMPose + MediaPipe 3-D against the ICC 15\u00b0 rule.",
     "topics": [
@@ -28,10 +28,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-29T13:06:40Z",
-    "pushed": "2026-11-29T13:19:25Z",
-    "days_since_push": 0.64,
-    "commits_window": 2,
-    "commits_year": 2,
+    "pushed": "2026-11-30T04:44:12Z",
+    "days_since_push": 7.0,
+    "commits_window": 3,
+    "commits_year": 3,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -62,7 +62,7 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 2,
+    "ci_runs": 3,
     "ci_success_rate": 1.0,
     "releases": 0,
     "last_release": null,
@@ -71,11 +71,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 50,
+    "score": 52,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 16.5,
+        "score": 17.5,
         "max": 25
       },
       "community": {
